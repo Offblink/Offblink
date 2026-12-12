@@ -65,7 +65,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets）。代表作：[Feel](https://g
 
 ### 我会一点，但都不深
 
-- **Java** —— 能裸写 SSM，Spore-Cloud 的微服务架子也是自己搭的；但没处理过高并发下的服务治理。
+- **Java** —— 能自己从头搭一个多模块服务端（Spore-Cloud 的 Eureka + 网关 + JWT 就是自己搭的）；但没处理过高并发下的服务治理。
 - **C#** —— WinUI 3 与 WinForms 各一个成品，别的没碰。
 - **Rust** —— 只会用 Tauri 2 做桌面壳，语言本身刚起步。
 - **Go** —— 只写过 gorilla/mux + websocket 的小服务。

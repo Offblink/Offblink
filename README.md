@@ -104,7 +104,6 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [TRead](https://github.com/Offblink/TRead) — 纯前端 Markdown 阅读
 - [Riddle--](https://github.com/Offblink/Riddle--) — 不需要 e-ink 的浏览器重生版
 - [RiddlePlus](https://github.com/Offblink/RiddlePlus) — Riddle-- 的进化版
-- [DAS](https://github.com/Offblink/DAS) — Canvas 绘图
 
 ### 10 · Note — 93 篇笔记 + 答案核查
 

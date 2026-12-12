@@ -12,6 +12,7 @@
 
 
 
+
 ### 1 · Fungi — 多主机房间式分布式 agent
 
 每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
@@ -49,7 +50,34 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [VIMD](https://github.com/Offblink/VIMD) — 同一需求的 Textual TUI 版
 - [Flower](https://github.com/Offblink/Flower) — 多流分段下载
 
-### 6 · 「黑」科技 — 终端是黑的
+### 5 · Batch — 13 岁，6217 行纯 cmd
+
+十三岁，在正式学编程之前，是这门没有画布、没有库、没有 API 的语言，让我第一次自己造出渲染。它只能跑在 Windows cmd 里，今天也已经没有维护价值 —— 但后来所有「在约束里把东西造出来」的习惯，都是从这里开始的。七年过去，我二十岁。
+
+那三个游戏（`●＆▲`、`黎明之后`、2048）的清单放在下一条。这一条我只想留给它教给我的东西：手上没有能力的时候，就先用手边唯一会的那样东西，把它做出来。
+
+### 6 · 游戏 — 从字符像素到光线投射
+
+从十三岁在 cmd 里用字符拼出画面，到十九岁自己写碰撞、渲染与对手 AI —— 十来个作品，每一个都能跑完、打通。
+
+**13 岁 · 没有画布，只有字符**
+
+- [batch](https://github.com/Offblink/batch) — `●＆▲`：3460 行文字冒险，生命 / 攻击 / BOSS / 商店 / `.jy` 存档，两小时剧情；`黎明之后` 是它的前作，2486 行
+- 同在仓内 — `2048` 批处理版、`兰顿蚂蚁`、`Game of Life 2.0`
+
+**之后 · 有库了，渲染、音效与对手都自己写**
+
+- [STARBOOM](https://github.com/Offblink/STARBOOM) — 街机射击：粒子池、实时音效生成、权重 AI（目标锁定 / 规避 / 泥石流边界策略）、人机与双人模式 — 4333 行
+- [Meteor](https://github.com/Offblink/Meteor) — STARBOOM 的 2D 前身：躲陨石、吃星星，碰撞与循环自己写，手感调过一遍 — 309 行
+- [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 光线投射（raycasting）恐怖迷宫：A\* 寻路幽灵、三关卡 + HUD；另有单文件 Canvas 网页版与 Android APK，也是 GhostWorld 的前身 — 4499 行
+- [Falling-Letters](https://github.com/Offblink/Falling-Letters) — 60 秒打字训练：三个难度滑块互相约束、落地变红判定、击中后粒子爆开 — 515 行
+- [Game-2048](https://github.com/Offblink/Game-2048) — 纯 tkinter 的 2048：合并每步只发生一次、死局判定、最高分落到用户目录 — 302 行
+- [Sliding-Puzzle](https://github.com/Offblink/Sliding-Puzzle) — 数字华容道（3 / 4 / 5 阶）：打乱必可解、逆序数判奇偶、按亮度自动挑字色 — 506 行
+- [Gomoku](https://github.com/Offblink/Gomoku) — 双人五子棋：四方连线、长连、越界与占位校验，顺手脱掉了 numpy — 354 行
+
+后五个原本都是单文件脚本，2026 年回头重构成了包：规则与界面分开、能 `python -m` 起、各自带单测（五个仓合计 47 个用例）。
+
+### 7 · 「黑」科技 — 终端是黑的
 
 字面意思：这三件都活在黑底白字的终端里，没有一行 GUI。
 
@@ -57,7 +85,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [whereami](https://github.com/Offblink/whereami) — 一行命令定出位置：不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查
 - [Beep_Player](https://github.com/Offblink/Beep_Player) — 没有声卡，借 cmd 的蜂鸣声把音乐放出来
 
-### 7 · 系统原生
+### 8 · 系统原生
 
 - [Dyn](https://github.com/Offblink/Dyn) — DirectComposition + D3D11 动态壁纸
 - [TongQue](https://github.com/Offblink/TongQue) — WinUI 3

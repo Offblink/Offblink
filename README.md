@@ -1,4 +1,4 @@
-# Blinvo 的个人 Profile!
+# Blinvo · Offblink
 
 > 在约束里造系统 —— 终端里、cmd 里、0.56MB 里的那种。
 
@@ -10,70 +10,107 @@
 
 ### 1 · Fungi — 多主机房间式分布式 agent
 
-每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播，带 WebUI 与 i18n。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
+每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
 
-→ [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi)
+- [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi) — 房间协议 · WebUI · i18n
 
-<sub>[Pot](https://github.com/Offblink/Pot) 同源，是受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
+<sub>[Pot](https://github.com/Offblink/Pot) — 同源，受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
 
 ### 2 · GhostWorld — 自研 3D 引擎 + 编辑器 + 元世界
 
-0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的；[GhostMaze](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) 是同一套光照与射线思路的原型。
+0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的。
 
-→ [GhostWorld](https://github.com/Offblink/GhostWorld)
+- [GhostWorld](https://github.com/Offblink/GhostWorld) — 引擎 + 编辑器 + 元世界
+- [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 同一套光照与射线思路的原型
 
 ### 3 · Spore — 一个需求，五个端
 
-浏览器扩展（MV3 + sidePanel）、Android、桌面、云后端（Spring Boot + Spring Cloud：Eureka 注册中心 + 网关 + JWT）、宣传片（Remotion）。一个需求拆到五个端，共用同一套同步协议。
+一个需求拆到五个端，共用同一套同步协议。
 
-→ [Spore](https://github.com/Offblink/Spore) · [Spore-Mobile](https://github.com/Offblink/Spore-Mobile) · [Spore-GUI](https://github.com/Offblink/Spore-GUI) · [Spore-Cloud](https://github.com/Offblink/Spore-Cloud) · [Spore-Promo](https://github.com/Offblink/Spore-Promo)
+- [Spore](https://github.com/Offblink/Spore) — 浏览器扩展（MV3 + sidePanel）
+- [Spore-Mobile](https://github.com/Offblink/Spore-Mobile) — Android
+- [Spore-GUI](https://github.com/Offblink/Spore-GUI) — 桌面（PySide6）
+- [Spore-Cloud](https://github.com/Offblink/Spore-Cloud) — 云后端（Spring Boot + Spring Cloud：Eureka + 网关 + JWT）
+- [Spore-Promo](https://github.com/Offblink/Spore-Promo) — 宣传片（Remotion）
 
 ### 4 · Qt 桌面应用 — 三代都上手过
 
-PyQt5 → PyQt6 → PySide6（+ qfluentwidgets）。代表作：[Feel](https://github.com/Offblink/Feel)（音视频/图片查看）、[MDPad](https://github.com/Offblink/MDPad)（Markdown 阅读器与编辑器）、[VIMD](https://github.com/Offblink/VIMD)（同一需求的 Textual TUI 版）、[Flower](https://github.com/Offblink/Flower)（多流分段下载）。
+PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成品。
+
+- [Feel](https://github.com/Offblink/Feel) — 音视频与图片查看
+- [MDPad](https://github.com/Offblink/MDPad) — Markdown 阅读器与编辑器
+- [VIMD](https://github.com/Offblink/VIMD) — 同一需求的 Textual TUI 版
+- [Flower](https://github.com/Offblink/Flower) — 多流分段下载
 
 ### 5 · Batch — 13 岁，6217 行纯 cmd
 
-`●＆▲`（3460 行字符世界，`○ △ ▲ ■ □ ☆` 全靠字符渲染）、`黎明之后`（2486 行，`mode con 56×21` 固定画布）、兰顿蚂蚁、Game of Life 2.0。
-
 十三岁，在正式学编程之前，是这门没有画布、没有库、没有 API 的语言，让我第一次自己造出渲染。它只能跑在 Windows cmd 里，今天也已经没有维护价值 —— 但后来所有「在约束里把东西造出来」的习惯，都是从这里开始的。七年过去，我二十岁。
 
-→ [batch](https://github.com/Offblink/batch)
+- [batch](https://github.com/Offblink/batch)
+  - `●＆▲` — 3460 行字符世界，`○ △ ▲ ■ □ ☆` 全靠字符渲染
+  - `黎明之后` — 2486 行，`mode con 56×21` 固定画布
+  - `兰顿蚂蚁` / `Game of Life 2.0` — 元胞自动机
 
 ### 6 · 三件黑科技 — 极端约束下达成
 
-[F6T](https://github.com/Offblink/F6T)：FFmpeg + Sixel，在终端里放电影。
-[whereami](https://github.com/Offblink/whereami)：不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查定位。
-[beep_player](https://github.com/Offblink/Beep_Player)：没有声卡，照样放音乐。
+- [F6T](https://github.com/Offblink/F6T) — FFmpeg + Sixel，在终端里放电影
+- [whereami](https://github.com/Offblink/whereami) — 不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查定位
+- [Beep_Player](https://github.com/Offblink/Beep_Player) — 没有声卡，照样放音乐
 
 ### 7 · 系统原生
 
-[Dyn](https://github.com/Offblink/Dyn)：DirectComposition + D3D11 动态壁纸。
-[TongQue](https://github.com/Offblink/TongQue)：WinUI 3。
-[Ake](https://github.com/Offblink/Ake)：Tauri 2 + Svelte。
-[Unlock](https://github.com/Offblink/Unlock)：WinForms / net48。
+- [Dyn](https://github.com/Offblink/Dyn) — DirectComposition + D3D11 动态壁纸
+- [TongQue](https://github.com/Offblink/TongQue) — WinUI 3
+- [Ake](https://github.com/Offblink/Ake) — Tauri 2 + Svelte
+- [Unlock](https://github.com/Offblink/Unlock) — WinForms / net48
 
 ### 8 · 手写前端 + 自研设计体系
 
-刻意不用框架：[Metro.css](https://github.com/Offblink/Metro.css)（Win8 Metro）、[Mobile-Design](https://github.com/Offblink/Mobile-Design)（M3 Expressive / Apple HIG / 液态玻璃）、[AA-Design](https://github.com/Offblink/AA-Design)（灵动岛）、[Gasp-Design](https://github.com/Offblink/Gasp-Design)（2D/3D 组件）、[meta-design](https://github.com/Offblink/meta-design)（StyleX + esbuild）。前端侧 [TRead](https://github.com/Offblink/TRead)、[Riddle--](https://github.com/Offblink/Riddle--) / [RiddlePlus](https://github.com/Offblink/RiddlePlus)、[DAS](https://github.com/Offblink/DAS) 也全是零构建。
+刻意不用框架，五套设计库都是自己写的。
+
+- [Metro.css](https://github.com/Offblink/Metro.css) — Win8 Metro
+- [Mobile-Design](https://github.com/Offblink/Mobile-Design) — M3 Expressive / Apple HIG / 液态玻璃
+- [AA-Design](https://github.com/Offblink/AA-Design) — 灵动岛
+- [Gasp-Design](https://github.com/Offblink/Gasp-Design) — 2D/3D 组件
+- [meta-design](https://github.com/Offblink/meta-design) — StyleX + esbuild
+
+前端侧也全是零构建：
+
+- [TRead](https://github.com/Offblink/TRead) — 纯前端 Markdown 阅读
+- [Riddle--](https://github.com/Offblink/Riddle--) — 不需要 e-ink 的浏览器重生版
+- [RiddlePlus](https://github.com/Offblink/RiddlePlus) — Riddle-- 的进化版
+- [DAS](https://github.com/Offblink/DAS) — Canvas 绘图
 
 ### 9 · Note — 93 篇笔记 + 答案核查
 
-[Big3-A-Review](https://github.com/Offblink/Big3-A-Review)：分科笔记 93 篇，外加「答案出入」「未决题目」两套自查表 —— 记下来之后要能对得上账。
+记下来之后要能对得上账。
 
-<sub>论文侧：[Ouro-Paper](https://github.com/Offblink/Ouro-Paper)，LaTeX 版论文，合著，负责撰写与实验协作；研究本身出自 [zhihumomo](https://github.com/zhihumomo) 的 [ouro](https://github.com/zhihumomo/ouro)。</sub>
+- [Big3-A-Review](https://github.com/Offblink/Big3-A-Review) — 分科笔记 93 篇，外加「答案出入」「未决题目」两套自查表
+
+<sub>论文侧：[Ouro-Paper](https://github.com/Offblink/Ouro-Paper) — LaTeX 版论文，合著，负责撰写与实验协作；研究本身出自 [zhihumomo](https://github.com/zhihumomo) 的 [ouro](https://github.com/zhihumomo/ouro)。</sub>
 
 ### 10 · 写作 — 从六岁的打油诗，到十九岁的长篇
 
-《性转之梦》写于十二三岁，五千字。那时什么都不会，只有非写不可的劲。
+《性转之梦》写于十二三岁，五千字，一个人一觉醒来成了女孩。那时什么都不会，只有非写不可的劲。
 
-**写身边的人**：《我的表姐》《沙县老板》《送别舍友》《我们的林小姐》《萍萍》（同一个人，写了两篇）《湿漉漉的七年前》—— 不写「我很难过」，只写六块钱一袋的包子，和开了半个世纪的铺子。
+**写身边的人** —— 不写「我很难过」，只写六块钱一袋的包子，和开了半个世纪的铺子。
 
-**写虚构的人**：《一个市井女孩的独白》（六七岁视角，把纽扣埋进土里等它开花）、《Freud》（白、蓝、黑的童话）、《绿茶辩护书》（把死写成玩笑，两杯都没有毒）、《碎彩窗》（十九岁写下的长篇：末日里的兄妹，与病房里的书写者，双线交叉，最后合流）。
+- 《我的表姐》
+- 《沙县老板》
+- 《送别舍友》
+- 《我们的林小姐》《萍萍》 — 同一个人，写了两篇
+- 《湿漉漉的七年前》
+
+**写虚构的人**
+
+- 《一个市井女孩的独白》 — 六七岁视角，把纽扣埋进土里等它开花
+- 《Freud》 — 白、蓝、黑的童话
+- 《绿茶辩护书》 — 把死写成玩笑，两杯都没有毒
+- 《碎彩窗》 — 十九岁写下的长篇：末日里的兄妹，与病房里的书写者，双线交叉，最后合流
 
 另有文言三篇（《至暗时刻》《闲人浅话》《高考前七日夜记》）与若干旧体诗，都收在一本叫《拾荒集》的集子里 —— 捡回来的东西，一件也没丢。
 
-→ 知乎：[Blinvo](https://www.zhihu.com/people/momo-91-4-42)
+→ 知乎：[blinvo](https://www.zhihu.com/people/momo-91-4-42)
 
 ---
 

@@ -4,6 +4,8 @@
 
 `Python` · `Qt（PyQt5 / PyQt6 / PySide6）` · `Java（Spring Boot + Spring Cloud）` · `TypeScript` · `C#（WinUI 3 / WinForms）` · `Rust（Tauri 2）` · `Batch` · `PowerShell`
 
+<sub>深浅差很多，见文末「我会一点 / 不会，正在学」。</sub>
+
 ---
 
 ### 1 · Fungi — 多主机房间式分布式 agent
@@ -61,12 +63,21 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets）。代表作：[Feel](https://g
 
 ---
 
-### 在补的短板
+### 我会一点，但都不深
 
-- **数据层** —— 关系型只有 MySQL，没有版本化迁移（Flyway / Alembic），没有缓存与队列。下一步把 Fungi 的房间状态搬出内存，Redis 管在线成员。
-- **并发模型** —— 现在停在 `threading` + 标准库 HTTP。要走到事件循环、背压、断线重连，而且带实测数字。
-- **一条深水区** —— 所有系统都停在应用层。二选一扎下去：把 GhostWorld 从软件渲染推到 GPU，或者写一个真跑得动的字节码 VM。
-- **被外人使用** —— 最高星仓库 15，没有一个库被别人依赖过。要把 [VisioRender](https://github.com/Offblink/VisioRender) / [whereami](https://github.com/Offblink/whereami) 正式发到 PyPI，接受兼容性与 issue 的压力。
+- **Java** —— 能裸写 SSM，Spore-Cloud 的微服务架子也是自己搭的；但没处理过高并发下的服务治理。
+- **C#** —— WinUI 3 与 WinForms 各一个成品，别的没碰。
+- **Rust** —— 只会用 Tauri 2 做桌面壳，语言本身刚起步。
+- **Go** —— 只写过 gorilla/mux + websocket 的小服务。
+- **Kotlin** —— 只会写 Compose Desktop 启动器。
+- **TypeScript** —— 前端写得多，类型系统用得浅。
+
+### 不会，正在学
+
+- **数据层** —— 只会 MySQL 建表；版本化迁移（Flyway / Alembic）、缓存与消息队列都没用过。下一步想把 Fungi 的房间状态搬出内存。
+- **并发模型** —— 停在 `threading` + 标准库 HTTP；事件循环、背压、断线重连还在补，补完会带实测数字。
+- **深层系统** —— 所有项目都停在应用层。GPU 渲染和字节码 VM 都不熟，准备选一条从头学。
+- **开源发布** —— 最高星仓库 15，没有库被别人依赖过。要学着正式发 PyPI，处理别人的 issue 和兼容性要求。
 
 ---
 

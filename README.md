@@ -18,6 +18,8 @@
 
 <sub>[Pot](https://github.com/Offblink/Pot) — 同源，受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
 
+<sub>[fungi-defense](https://github.com/Offblink/fungi-defense) — 这门课的答辩稿（open-slide，一页一个 React 组件）。</sub>
+
 ### 2 · GhostWorld — 自研 3D 引擎 + 编辑器 + 元世界
 
 0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的。
@@ -34,6 +36,8 @@
 - [Spore-GUI](https://github.com/Offblink/Spore-GUI) — 桌面（PySide6）
 - [Spore-Cloud](https://github.com/Offblink/Spore-Cloud) — 云后端（Spring Boot + Spring Cloud：Eureka + 网关 + JWT）
 - [Spore-Promo](https://github.com/Offblink/Spore-Promo) — 宣传片（Remotion）
+
+<sub>[spore-defense](https://github.com/Offblink/spore-defense) — 27 页系统详细设计答辩稿：BCE 抽取、PIM 类图、接口契约、E-R 与数据表、UI 原型（open-slide + React）。</sub>
 
 ### 4 · Qt 桌面应用 — 三代都上手过
 

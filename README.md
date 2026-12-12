@@ -1,4 +1,4 @@
-# Blinvo 的个性化 Profile!
+# Blinvo · Offblink
 
 > 在约束里造系统 —— 终端里、cmd 里、0.56MB 里的那种。
 
@@ -57,11 +57,13 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
   - `黎明之后` — 2486 行，`mode con 56×21` 固定画布
   - `兰顿蚂蚁` / `Game of Life 2.0` — 元胞自动机
 
-### 6 · 三件黑科技 — 极端约束下达成
+### 6 · 「黑」科技 — 终端是黑的
+
+字面意思：这三件都活在黑底白字的终端里，没有一行 GUI。
 
 - [F6T](https://github.com/Offblink/F6T) — FFmpeg + Sixel，在终端里放电影
-- [whereami](https://github.com/Offblink/whereami) — 不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查定位
-- [Beep_Player](https://github.com/Offblink/Beep_Player) — 没有声卡，照样放音乐
+- [whereami](https://github.com/Offblink/whereami) — 一行命令定出位置：不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查
+- [Beep_Player](https://github.com/Offblink/Beep_Player) — 没有声卡，借 cmd 的蜂鸣声把音乐放出来
 
 ### 7 · 系统原生
 
@@ -97,7 +99,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 
 ### 10 · 写作 — 从六岁的打油诗，到十九岁的长篇
 
-《性转之梦》写于十二三岁，五千字。那时什么都不会，只有非写不可的劲。
+《性转之梦》写于十二三岁，五千字，一个人一觉醒来成了女孩。那时什么都不会，只有非写不可的劲。
 
 **写身边的人** —— 不写「我很难过」，只写六块钱一袋的包子，和开了半个世纪的铺子。
 

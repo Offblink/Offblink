@@ -70,10 +70,9 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [STARBOOM](https://github.com/Offblink/STARBOOM) — 街机射击：粒子池、实时音效生成、权重 AI（目标锁定 / 规避 / 泥石流边界策略）、人机与双人模式 — 4333 行
 - [Meteor](https://github.com/Offblink/Meteor) — STARBOOM 的 2D 前身：躲陨石、吃星星，碰撞与循环自己写，手感调过一遍 — 309 行
 - [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 光线投射（raycasting）恐怖迷宫：A\* 寻路幽灵、三关卡 + HUD；另有单文件 Canvas 网页版与 Android APK，也是 GhostWorld 的前身 — 4499 行
-- [Falling-Letters](https://github.com/Offblink/Falling-Letters) — 60 秒打字训练：三个难度滑块互相约束、落地变红判定、击中后粒子爆开 — 515 行
 - [Big-Two](https://github.com/Offblink/Big-Two) — 《锄大地》广东 / 潮汕玩法：三条可出、A 当 1 作最小顺子、花色定胜负；带 AI 对手（能压就压、优先不拆牌、对手报单时改出多张）— 1165 行
 
-其中三个原本是单文件脚本，2026 年回头重构成了包：规则与界面分开、能 `python -m` 起、各自带单测（三仓合计 39 个用例）。
+其中两个原本是单文件脚本，2026 年回头重构成了包：规则与界面分开、能 `python -m` 起、各自带单测（两仓合计 30 个用例）。
 
 ### 7 · 「黑」科技 — 终端是黑的
 

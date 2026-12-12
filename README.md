@@ -2,7 +2,9 @@
 
 > 在约束里造系统 —— 终端里、cmd 里、0.56MB 里的那种。
 
-`Python` · `Qt（PyQt5 / PyQt6 / PySide6）` · `Java（Spring Boot + Spring Cloud）` · `TypeScript` · `C#（WinUI 3 / WinForms）` · `Rust（Tauri 2）` · `Batch` · `PowerShell`
+`Python` · `Java（Spring Boot + Spring Cloud）` · `TypeScript`<br>
+`Qt（PyQt5 / PyQt6 / PySide6）` · `C#（WinUI 3 / WinForms）` · `Rust（Tauri 2）`<br>
+`Batch` · `PowerShell`
 
 <sub>深浅差很多，见文末「我会一点 / 不会，正在学」。</sub>
 

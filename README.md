@@ -1,6 +1,6 @@
 # Blinvo 的个人主页！
 
-> I wonder, I love | 永远好奇，热爱一切
+> I wonder, I love.
 
 `Python` · `Java（Spring Boot + Spring Cloud）` · `TypeScript`<br>
 `Qt（PyQt5 / PyQt6 / PySide6）` · `C#（WinUI 3 / WinForms）` · `Rust（Tauri 2）`<br>

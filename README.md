@@ -73,7 +73,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets）。代表作：[Feel](https://g
 
 另有文言三篇（《至暗时刻》《闲人浅话》《高考前七日夜记》）与若干旧体诗，都收在一本叫《拾荒集》的集子里 —— 捡回来的东西，一件也没丢。
 
-→ 知乎：[blinvo](https://www.zhihu.com/people/momo-91-4-42)
+→ 知乎：[Blinvo](https://www.zhihu.com/people/momo-91-4-42)
 
 ---
 

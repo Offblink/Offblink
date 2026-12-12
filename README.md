@@ -12,7 +12,7 @@
 
 每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
 
-- [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi) — 房间协议 · WebUI · i18n
+- [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi) — 房间协议、WebUI、i18n
 
 <sub>[Pot](https://github.com/Offblink/Pot) — 同源，受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
 

@@ -1,4 +1,4 @@
-# Blinvo 的个性化 Profile!
+# Blinvo 的个人主页！
 
 > 在约束里造系统 —— 终端里、cmd 里、0.56MB 里的那种。
 

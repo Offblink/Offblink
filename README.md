@@ -25,9 +25,16 @@
 0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的。
 
 - [GhostWorld](https://github.com/Offblink/GhostWorld) — 引擎 + 编辑器 + 元世界
-- [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 同一套光照与射线思路的原型
 
-### 3 · Spore — 一个需求，五个端
+### 3 · 游戏 — 三个成品，近一万行
+
+三个都做得完、玩得通，两个的渲染与音效是自己写的。
+
+- [Big-Two](https://github.com/Offblink/Big-Two) — 《锄大地》，广东/潮汕规则：三条可出、A 作最小顺子、花色定胜负；纯标准库 tkinter，带 AI 对手 — 1165 行
+- [STARBOOM](https://github.com/Offblink/STARBOOM) — 街机射击：粒子池、实时音效生成、权重 AI（目标锁定 / 规避 / 泥石流边界策略）、人机与双人模式 — 4333 行
+- [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 光线投射（raycasting）恐怖迷宫：A\* 寻路幽灵、三关卡 + HUD；同一份游戏另有单文件 Canvas 网页版与 Android APK — 4499 行
+
+### 4 · Spore — 一个需求，五个端
 
 一个需求拆到五个端，共用同一套同步协议。
 
@@ -39,7 +46,7 @@
 
 <sub>[spore-defense](https://github.com/Offblink/spore-defense) — 27 页系统详细设计答辩稿：BCE 抽取、PIM 类图、接口契约、E-R 与数据表、UI 原型（open-slide + React）。</sub>
 
-### 4 · Qt 桌面应用 — 三代都上手过
+### 5 · Qt 桌面应用 — 三代都上手过
 
 PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成品。
 
@@ -48,7 +55,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [VIMD](https://github.com/Offblink/VIMD) — 同一需求的 Textual TUI 版
 - [Flower](https://github.com/Offblink/Flower) — 多流分段下载
 
-### 5 · Batch — 13 岁，6217 行纯 cmd
+### 6 · Batch — 13 岁，6217 行纯 cmd
 
 十三岁，在正式学编程之前，是这门没有画布、没有库、没有 API 的语言，让我第一次自己造出渲染。它只能跑在 Windows cmd 里，今天也已经没有维护价值 —— 但后来所有「在约束里把东西造出来」的习惯，都是从这里开始的。七年过去，我二十岁。
 
@@ -57,7 +64,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
   - `黎明之后` — 2486 行，`mode con 56×21` 固定画布
   - `兰顿蚂蚁` / `Game of Life 2.0` — 元胞自动机
 
-### 6 · 「黑」科技 — 终端是黑的
+### 7 · 「黑」科技 — 终端是黑的
 
 字面意思：这三件都活在黑底白字的终端里，没有一行 GUI。
 
@@ -65,14 +72,14 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [whereami](https://github.com/Offblink/whereami) — 一行命令定出位置：不用 GPS、不要 API Key，扫 Wi-Fi + protobuf 反查
 - [Beep_Player](https://github.com/Offblink/Beep_Player) — 没有声卡，借 cmd 的蜂鸣声把音乐放出来
 
-### 7 · 系统原生
+### 8 · 系统原生
 
 - [Dyn](https://github.com/Offblink/Dyn) — DirectComposition + D3D11 动态壁纸
 - [TongQue](https://github.com/Offblink/TongQue) — WinUI 3
 - [Ake](https://github.com/Offblink/Ake) — Tauri 2 + Svelte
 - [Unlock](https://github.com/Offblink/Unlock) — WinForms / net48
 
-### 8 · 手写前端 + 自研设计体系
+### 9 · 手写前端 + 自研设计体系
 
 刻意不用框架，五套设计库都是自己写的。
 
@@ -89,7 +96,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [RiddlePlus](https://github.com/Offblink/RiddlePlus) — Riddle-- 的进化版
 - [DAS](https://github.com/Offblink/DAS) — Canvas 绘图
 
-### 9 · Note — 93 篇笔记 + 答案核查
+### 10 · Note — 93 篇笔记 + 答案核查
 
 记下来之后要能对得上账。
 
@@ -97,7 +104,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 
 <sub>论文侧：[Ouro-Paper](https://github.com/Offblink/Ouro-Paper) — LaTeX 版论文，合著，负责撰写与实验协作；研究本身出自 [zhihumomo](https://github.com/zhihumomo) 的 [ouro](https://github.com/zhihumomo/ouro)。</sub>
 
-### 10 · 写作 — 从六岁的打油诗，到十九岁的长篇
+### 11 · 写作 — 从六岁的打油诗，到十九岁的长篇
 
 《性转之梦》写于十二三岁，五千字。那时什么都不会，只有非写不可的劲。
 

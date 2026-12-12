@@ -71,12 +71,9 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - [Meteor](https://github.com/Offblink/Meteor) — STARBOOM 的 2D 前身：躲陨石、吃星星，碰撞与循环自己写，手感调过一遍 — 309 行
 - [GhostMaze_Made_By_LightCasting](https://github.com/Offblink/GhostMaze_Made_By_LightCasting) — 光线投射（raycasting）恐怖迷宫：A\* 寻路幽灵、三关卡 + HUD；另有单文件 Canvas 网页版与 Android APK，也是 GhostWorld 的前身 — 4499 行
 - [Falling-Letters](https://github.com/Offblink/Falling-Letters) — 60 秒打字训练：三个难度滑块互相约束、落地变红判定、击中后粒子爆开 — 515 行
-- [2048](https://github.com/Offblink/2048) — 纯 tkinter 的 2048：合并每步只发生一次、死局判定、最高分落到用户目录 — 302 行
-- [Sliding-Puzzle](https://github.com/Offblink/Sliding-Puzzle) — 数字华容道（3 / 4 / 5 阶）：打乱必可解、逆序数判奇偶、按亮度自动挑字色 — 506 行
-- [Gomoku](https://github.com/Offblink/Gomoku) — 双人五子棋：四方连线、长连、越界与占位校验，顺手脱掉了 numpy — 354 行
 - [Big-Two](https://github.com/Offblink/Big-Two) — 《锄大地》广东 / 潮汕玩法：三条可出、A 当 1 作最小顺子、花色定胜负；带 AI 对手（能压就压、优先不拆牌、对手报单时改出多张）— 1165 行
 
-这些里有六个原本是单文件脚本，2026 年回头重构成了包：规则与界面分开、能 `python -m` 起、各自带单测（六仓合计 72 个用例）。
+其中三个原本是单文件脚本，2026 年回头重构成了包：规则与界面分开、能 `python -m` 起、各自带单测（三仓合计 39 个用例）。
 
 ### 7 · 「黑」科技 — 终端是黑的
 

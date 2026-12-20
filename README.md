@@ -41,9 +41,9 @@
 
 <sub>[spore-defense](https://github.com/Offblink/spore-defense) — 27 页系统详细设计答辩稿：BCE 抽取、PIM 类图、接口契约、E-R 与数据表、UI 原型（open-slide + React）。</sub>
 
-### 4 · Tender — Windows 11 桌面外壳
+### 4 · Tender — Windows 11 上的子操作系统
 
-不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 4.1 万行 C++ + 3.0 万行 QML。
+不止是外壳 —— 在 Windows 11 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 4.1 万行 C++ + 3.0 万行 QML。
 
 - [Tender](https://github.com/Offblink/Tender) — 前身 Wag
 

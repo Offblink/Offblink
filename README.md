@@ -84,7 +84,10 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 
 ### 8 · 系统原生
 
-- [Wag](https://github.com/Offblink/Wag) — Windows 11 外壳（C++20 + Qt 6 Quick/QML + Win32）：开始屏幕 / 替代任务栏 / Charms / Alt+Tab·Win+Tab 切换器
+- [Tender](https://github.com/Offblink/Tender)（原 Wag）— Windows 11 桌面外壳（C++20 + Qt 6 Quick/QML + Win32 + OpenCV）：开始屏幕 / 替代任务栏 / 切换器 / 文件窗口与桌面图标层 / 通知接管与通知中心 / Win+R / 任务管理器 / 铜雀应用锁（含人脸）/ 凤辣子使用时长 / 动态壁纸 / 文件解锁
+
+<sub>Tender 把 Dyn、TongQue、Unlock 等单点作品收进同一个外壳，作为原生子系统实现；旧仓库保留。</sub>
+
 - [Dyn](https://github.com/Offblink/Dyn) — DirectComposition + D3D11 动态壁纸
 - [TongQue](https://github.com/Offblink/TongQue) — WinUI 3
 - [Ake](https://github.com/Offblink/Ake) — Tauri 2 + Svelte
@@ -142,7 +145,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 ### 我会一点，但都不深
 
 - **C#** —— WinUI 3 与 WinForms 各一个成品，别的没碰。
-- **C++** —— 只做过 Wag 一个成品（C++20 + Qt 6 QML + Win32），语言和 Win32 都还在边写边查。
+- **C++** —— 只做过 Tender（原 Wag）一个成品（C++20 + Qt 6 QML + Win32 + OpenCV），语言和 Win32 都还在边写边查。
 - **Rust** —— 只会用 Tauri 2 做桌面壳，语言本身刚起步。
 - **Go** —— 只写过 gorilla/mux + websocket 的小服务。
 - **Kotlin** —— 只会写 Compose Desktop 启动器。

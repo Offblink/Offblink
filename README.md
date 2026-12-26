@@ -43,19 +43,23 @@
 
 ### 4 · Tender — Windows 11 上的子操作系统
 
-不止是外壳 —— 在 Windows 11 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 4.1 万行 C++ + 3.0 万行 QML。
+不止是外壳 —— 在 Windows 11 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.5 万行 C++（含头文件，不含生成的拼音数据）+ 4.2 万行 QML。
 
 - [Tender](https://github.com/Offblink/Tender) — 前身 Wag
 
-开始屏幕 / 搜索 / 替代任务栏 / Charms / Alt+Tab·Win+Tab 切换器 / 文件窗口与桌面图标层 / 动态壁纸 / 文件解锁 / 通知接管与通知中心 / Win+R 运行框 / 任务管理器 / 铜雀应用锁（含人脸）/ 凤辣子使用时长 / 提醒·状态·月历，全在同一个 exe 里。
+开始屏幕 / 搜索 / 替代任务栏 / Charms / Alt+Tab·Win+Tab 切换器 / 文件窗口与桌面图标层 / 动态壁纸 / 文件解锁 / 通知接管与通知中心 / Win+R 运行框 / 任务管理器 / 铜雀应用锁（含人脸）/ 凤辣子使用时长 / 截屏·录屏·OCR·滚动截屏 / Win+H 本地语音输入 / 媒体查看器 Feel / 附近传输 / 离开一下 Agent / 自定义光标与放大镜 / Picker API / 专属铃声·低电量接管 / 提醒·状态·月历，全在同一个 exe 里。
 
-<sub>把 Dyn、TongQue、Unlock、凤辣子等单点作品收成原生子系统；旧仓库保留。</sub>
+<sub>把 Dyn、TongQue、Unlock、凤辣子、Feel 等单点作品收成原生子系统；旧仓库保留。</sub>
+
+<sub>[Breezer](https://github.com/Offblink/Breezer) — 配套默认浏览器（C++ / Qt 6 QML + WebView2），通过 Tender Picker API 调用文件选择器。</sub>
+
+<sub>[Tender-Promo](https://github.com/Offblink/Tender-Promo) — Remotion 合成的宣传片工程与真实抓图素材。</sub>
 
 ### 5 · Qt 桌面应用 — 三代都上手过
 
 PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成品。
 
-- [Feel](https://github.com/Offblink/Feel) — 音视频与图片查看
+- [Feel](https://github.com/Offblink/Feel) — 音视频与图片查看（已并入 Tender 为原生内置媒体查看器，旧独立版 EOL）
 - [MDPad](https://github.com/Offblink/MDPad) — Markdown 阅读器与编辑器
 - [VIMD](https://github.com/Offblink/VIMD) — 同一需求的 Textual TUI 版
 - [Flower](https://github.com/Offblink/Flower) — 多流分段下载

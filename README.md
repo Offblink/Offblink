@@ -15,11 +15,11 @@
 
 ### 1 · Tender — Windows 上的子操作系统
 
-不止是外壳 —— 在 Windows 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.5 万行 C++（含头文件，不含生成的拼音数据）+ 4.2 万行 QML。
+不止是外壳 —— 在 Windows 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.9 万行 C++（含头文件，不含生成的拼音数据）+ 4.5 万行 QML。
 
 - [Tender](https://github.com/Offblink/Tender) — 前身 Wag
 
-开始屏幕 / 搜索 / 替代任务栏 / Charms / Alt+Tab·Win+Tab 切换器 / 文件窗口与桌面图标层 / 动态壁纸 / 文件解锁 / 通知接管与通知中心 / Win+R 运行框 / 任务管理器 / 铜雀应用锁（含人脸）/ 凤辣子使用时长 / 截屏·录屏·OCR·滚动截屏 / Win+H 本地语音输入 / 媒体查看器 Feel / 附近传输 / 离开一下 Agent / 自定义光标与放大镜 / Picker API / 专属铃声·低电量接管 / 提醒·状态·月历，全在同一个 exe 里。
+开始屏幕 / 搜索 / 替代任务栏 / Charms / Alt+Tab·Win+Tab 切换器 / 文件窗口与桌面图标层（垃圾桶 / 涂抹多选）/ 动态壁纸 / 文件解锁 / 通知接管与通知中心 / Win+R 运行框 / 任务管理器 / 铜雀应用锁（含人脸 · 指纹）/ 闲置锁屏 / 待机 / 凤辣子使用时长 / 截屏·录屏·OCR·滚动截屏 / Win+H 本地语音输入 / 媒体查看器 Feel / 附近传输 / 离开一下 Agent / 自定义光标与放大镜 / 剪贴板历史（Win+V）/ 音量·静音键接管 / Picker API / 专属铃声·低电量接管 / 提醒·状态·月历，全在同一个 exe 里。
 
 <sub>把 Dyn、TongQue、Unlock、凤辣子、Feel 等单点作品收成原生子系统；旧仓库保留。</sub>
 
@@ -105,13 +105,14 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 
 ### 10 · 手写前端 + 自研设计体系
 
-刻意不用框架，五套设计库都是自己写的。
+刻意不用框架，六套设计库都是自己写的。
 
 - [Metro.css](https://github.com/Offblink/Metro.css) — Win8 Metro
 - [Mobile-Design](https://github.com/Offblink/Mobile-Design) — M3 Expressive / Apple HIG / 液态玻璃
 - [AA-Design](https://github.com/Offblink/AA-Design) — 灵动岛
 - [Gasp-Design](https://github.com/Offblink/Gasp-Design) — 2D/3D 组件
 - [meta-design](https://github.com/Offblink/meta-design) — StyleX + esbuild
+- [Tonight](https://github.com/Offblink/Tonight) — Tender 的 QML 组件库与设计系统（81 个组件）
 
 前端侧也全是零构建：
 
@@ -167,7 +168,7 @@ PyQt5 → PyQt6 → PySide6（+ qfluentwidgets），一批带发版流程的成�
 - **数据层** —— 只会 MySQL 建表；版本化迁移（Flyway / Alembic）、缓存与消息队列都没用过。下一步想把 Fungi 的房间状态搬出内存。
 - **并发模型** —— 停在 `threading` + 标准库 HTTP；事件循环、背压、断线重连还在补，补完会带实测数字。
 - **深层系统** —— 所有项目都停在应用层。GPU 渲染和字节码 VM 都不熟，准备选一条从头学。
-- **开源发布** —— 最高星仓库 15，没有库被别人依赖过。要学着正式发 PyPI，处理别人的 issue 和兼容性要求。
+- **开源发布** —— 最高星仓库 16，没有库被别人依赖过。要学着正式发 PyPI，处理别人的 issue 和兼容性要求。
 
 ---
 

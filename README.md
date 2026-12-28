@@ -13,35 +13,7 @@
 
 
 
-### 1 · Fungi — 多主机房间式分布式 agent
-
-每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
-
-- [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi) — 房间协议、WebUI、i18n
-
-<sub>[Pot](https://github.com/Offblink/Pot) — 同源，受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
-
-<sub>[fungi-defense](https://github.com/Offblink/fungi-defense) — 这门课的答辩稿（open-slide，一页一个 React 组件）。</sub>
-
-### 2 · GhostWorld — 自研 3D 引擎 + 编辑器 + 元世界
-
-0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的。
-
-- [GhostWorld](https://github.com/Offblink/GhostWorld) — 引擎 + 编辑器 + 元世界
-
-### 3 · Spore — 一个需求，五个端
-
-一个需求拆到五个端，共用同一套同步协议。
-
-- [Spore](https://github.com/Offblink/Spore) — 浏览器扩展（MV3 + sidePanel）
-- [Spore-Mobile](https://github.com/Offblink/Spore-Mobile) — Android
-- [Spore-GUI](https://github.com/Offblink/Spore-GUI) — 桌面（PySide6）
-- [Spore-Cloud](https://github.com/Offblink/Spore-Cloud) — 云后端（Spring Boot + Spring Cloud：Eureka + 网关 + JWT）
-- [Spore-Promo](https://github.com/Offblink/Spore-Promo) — 宣传片（Remotion）
-
-<sub>[spore-defense](https://github.com/Offblink/spore-defense) — 27 页系统详细设计答辩稿：BCE 抽取、PIM 类图、接口契约、E-R 与数据表、UI 原型（open-slide + React）。</sub>
-
-### 4 · Tender — Windows 11 上的子操作系统
+### 1 · Tender — Windows 11 上的子操作系统
 
 不止是外壳 —— 在 Windows 11 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.5 万行 C++（含头文件，不含生成的拼音数据）+ 4.2 万行 QML。
 
@@ -54,6 +26,34 @@
 <sub>[Breezer](https://github.com/Offblink/Breezer) — 配套默认浏览器（C++ / Qt 6 QML + WebView2），通过 Tender Picker API 调用文件选择器。</sub>
 
 <sub>[Tender-Promo](https://github.com/Offblink/Tender-Promo) — Remotion 合成的宣传片工程与真实抓图素材。</sub>
+
+### 2 · Fungi — 多主机房间式分布式 agent
+
+每台主机是一个节点，节点内可以继续下派子 Agent；房间协议负责发现、加入与广播。CI 是 `pytest + ruff + Playwright` 三道门禁，release 自动发版。
+
+- [CN-Fungi/Fungi](https://github.com/CN-Fungi/Fungi) — 房间协议、WebUI、i18n
+
+<sub>[Pot](https://github.com/Offblink/Pot) — 同源，受 Dot 类「常驻总管 + 任务看板」模型启发的复刻：Kotlin Compose 启动器 + Python 引擎 + UI Automation。</sub>
+
+<sub>[fungi-defense](https://github.com/Offblink/fungi-defense) — 这门课的答辩稿（open-slide，一页一个 React 组件）。</sub>
+
+### 3 · GhostWorld — 自研 3D 引擎 + 编辑器 + 元世界
+
+0.56MB，纯软件渲染。引擎、地图编辑器、元世界是一起长出来的。
+
+- [GhostWorld](https://github.com/Offblink/GhostWorld) — 引擎 + 编辑器 + 元世界
+
+### 4 · Spore — 一个需求，五个端
+
+一个需求拆到五个端，共用同一套同步协议。
+
+- [Spore](https://github.com/Offblink/Spore) — 浏览器扩展（MV3 + sidePanel）
+- [Spore-Mobile](https://github.com/Offblink/Spore-Mobile) — Android
+- [Spore-GUI](https://github.com/Offblink/Spore-GUI) — 桌面（PySide6）
+- [Spore-Cloud](https://github.com/Offblink/Spore-Cloud) — 云后端（Spring Boot + Spring Cloud：Eureka + 网关 + JWT）
+- [Spore-Promo](https://github.com/Offblink/Spore-Promo) — 宣传片（Remotion）
+
+<sub>[spore-defense](https://github.com/Offblink/spore-defense) — 27 页系统详细设计答辩稿：BCE 抽取、PIM 类图、接口契约、E-R 与数据表、UI 原型（open-slide + React）。</sub>
 
 ### 5 · Qt 桌面应用 — 三代都上手过
 

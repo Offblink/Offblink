@@ -13,9 +13,9 @@
 
 
 
-### 1 · Tender — Windows 11 上的子操作系统
+### 1 · Tender — Windows 上的子操作系统
 
-不止是外壳 —— 在 Windows 11 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.5 万行 C++（含头文件，不含生成的拼音数据）+ 4.2 万行 QML。
+不止是外壳 —— 在 Windows 上自己长出一套桌面：不注入进程、不改系统文件、不要管理员权限、不引入 WebView。C++20 + Qt 6 Quick/QML + Win32 + OpenCV，约 8.5 万行 C++（含头文件，不含生成的拼音数据）+ 4.2 万行 QML。
 
 - [Tender](https://github.com/Offblink/Tender) — 前身 Wag
 
